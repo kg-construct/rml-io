@@ -16,7 +16,7 @@ of the triples to be exported.
 Logical Targets are defined in Term Maps. A Term Map MAY contain
 one or more `rml:logicalTarget` properties to export all triples containing
 the generated term to different targets. Specifically, when generating a
-triple `t`, if any of the term maps involved in the generation of `t`
+triple (or quad) `t`, if any of the term maps involved in the generation of `t`
 contains a Logical Target `LT`, then triple `t` exported to target `LT`.
 If none of those Term Maps contains a Logical Target,
 then the triple `t` is sent to the default target of the RML processor.
