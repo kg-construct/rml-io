@@ -83,3 +83,4 @@ RMLSTC0012b,Complex XML source,Tests the generation of triples from complex XML 
 RMLSTC0012c,Complex XML source,Tests the generation of triples from complex XML sources,no,companies.xml,default.nq,,,,
 RMLSTC0012d,Complex XML source,Tests the generation of triples from complex XML sources,no,companies.xml,default.nq,,,,
 RMLSTC0012e,Complex XML source,Tests the generation of triples from complex XML sources,no,companies.xml,default.nq,,,,
+RMLSTC0004d,Source with an empty value,Test that an empty CSV value is a value in an IRI template,no,Friends.csv,default.nq,,,,
