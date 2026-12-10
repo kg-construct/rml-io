@@ -83,3 +83,4 @@ RMLSTC0012b,Complex XML source,Tests the generation of triples from complex XML 
 RMLSTC0012c,Complex XML source,Tests the generation of triples from complex XML sources,no,companies.xml,default.nq,,,,
 RMLSTC0012d,Complex XML source,Tests the generation of triples from complex XML sources,no,companies.xml,default.nq,,,,
 RMLSTC0012e,Complex XML source,Tests the generation of triples from complex XML sources,no,companies.xml,default.nq,,,,
+RMLTTC0004h,Target N-Triples with a named graph,Test that a quad in a named graph for an N-Triples Target is an error,yes,Friends.json,,,,,
