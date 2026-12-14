@@ -21,6 +21,8 @@ contains a Logical Target `LT`, then triple `t` exported to target `LT`.
 If none of those Term Maps contains a Logical Target,
 then the triple `t` is sent to the default target of the RML processor.
 
+For a triple `t` of a referencing object map [[RML]], the term maps involved in its generation are those of the Triples Map that contains it: its subject map, predicate maps and graph maps. The parent Triples Map's subject map generates the object of `t`, but its Logical Targets receive only the parent's own triples, as RML-Core takes the graphs of `t` from the child's graph maps alone. To send `t` to another Logical Target, declare it on the predicate map.
+
 Multiple Logical Targets MAY be combined by specifying multiple Logical Targets
 in the same Term Map or multiple Term Maps of the same RDF triple
 (Section [[[#multiple-targets]]]).
